@@ -17,5 +17,4 @@ Lab 2 files:
 - LO2_T3_Sizes_se261004 (1).docx
 - LO2_T4_Compression-se261004 (1).xlsx
 - LO2_T5_Integrity_Formats_se261004 (1).docx
--
 
