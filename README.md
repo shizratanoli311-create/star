@@ -1,4 +1,4 @@
-# Star Repository
+# AICT LAB
 
 ## Lab 1
 
